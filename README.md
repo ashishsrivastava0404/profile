@@ -1,113 +1,253 @@
-# 👋 Hi, I’m Ashish Kumar Srivastava
+# Hi there 👋 I'm Ashish Kumar Srivastava
 
-🔭 I’m a Senior Site Reliability & DevOps Engineer with 12+ years of experience in system administration, cloud infrastructure, and automation.  
-🌐 Currently based in Lucknow/Noida, India — open to remote or on-site roles in Bangalore, Tokyo, and beyond.  
-⚡ Passionate about building scalable, secure, and cost-optimized platforms using AWS, Terraform, Kubernetes, and open-source tools.
+<p align="center">
+  <b>DevOps Lead • Site Reliability Engineer • Cloud & Infrastructure Professional</b>
+</p>
 
----
-
-## 📫 Contact Me
-
-- Email: [ashish.srivastava0404@gmail.com](mailto:ashish.srivastava0404@gmail.com)  
-- Phone: +91-9415530404  
-- LinkedIn: [linkedin.com/in/ashishsrivastava0404](https://linkedin.com/in/ashishsrivastava0404)  
-- Location: Lucknow, Uttar Pradesh, India  
-
----
-
-## 🧰 Core Competencies
-
-- AWS Cost Optimization & Architecture  
-- Central NOC Management & Incident Leadership  
-- Infrastructure as Code (CloudFormation / Terraform)  
-- Containerization & CI/CD (Docker, Jenkins, GitLab, GitHub Actions)  
-- Kubernetes, Helm & GitOps Workflows  
-- Linux Administration (Red Hat, Ubuntu) & Networking  
-- Monitoring & Observability (Grafana, Kibana, Zabbix, Nagios)  
-- Team Leadership & Cross-Functional Collaboration  
+<p align="center">
+  <a href="mailto:ashish.srivastava0404@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ashish.srivastava0404%40gmail.com-red?style=for-the-badge&logo=gmail">
+  </a>
+  <a href="https://linkedin.com/in/ashishsrivastava0404">
+    <img src="https://img.shields.io/badge/LinkedIn-Ashish%20Srivastava-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-success?style=for-the-badge">
+</p>
 
 ---
 
-## 💼 Professional Experience
+## 🚀 About Me
 
-### One97 Communications (Paytm)  
-**Senior Site Reliability Engineer** · Noida (Hybrid) · Jun 2022 – Jul 2025  
-- Managed Central NOC to guarantee 24/7 uptime and rapid incident response  
-- Led AWS cost-optimization projects, saving 20%+ on infrastructure spend  
-- Automated monitoring with Grafana, Kibana & Zabbix to reduce alert noise  
-- Orchestrated container migrations to AWS EKS & Elastic Beanstalk  
+I'm a **DevOps Lead & Site Reliability Engineer** with **12+ years** of experience designing, automating, and managing scalable cloud infrastructure.
 
-### Reliance Corporate IT Park Ltd  
-**Executive IT** · Lucknow · Sep 2018 – May 2022  
-- Supervised a team of 5 engineers in Linux & VMware environments  
-- Architected ASP.NET web-app migrations and database optimizations  
-- Implemented patch management and security hardening across all systems  
-- Coordinated with stakeholders to deliver infrastructure upgrades on time  
+Currently leading DevOps initiatives at **KDS Services Pvt. Ltd.**, where I manage hybrid Kubernetes platforms, GitOps deployments, cloud infrastructure, observability, and CI/CD automation.
 
-### Singsys Pte Ltd  
-**System Engineer** · Lucknow · Dec 2016 – Sep 2018  
-- Built CI/CD pipelines with Jenkins & GitLab for faster release cycles  
-- Deployed and managed AWS EC2, VPC and Elastic Beanstalk environments  
-- Automated routine tasks via Python & Shell scripts to boost reliability  
+I enjoy solving infrastructure problems, reducing cloud costs, improving reliability, and building platforms developers love.
 
-*(Earlier roles at Logbull IT Solutions, Progressive Infotech & Trimax IT focused on Linux server management, virtualization, networking and PHP platform support.)*
+- ☁️ AWS Cloud & Hybrid Infrastructure
+- ☸️ Kubernetes (AWS EKS & On-Prem)
+- 🚀 GitOps with ArgoCD
+- 🏗 Infrastructure as Code (Terraform & Ansible)
+- 🔄 CI/CD Automation
+- 📊 Monitoring & Observability
+- 💰 AWS Cost Optimization
+- 🛡 Linux, Networking & Security
 
 ---
 
-## 🛠 Technical Skills
+# 💼 Current Role
 
-| Category           | Tools & Technologies                              |
-|--------------------|----------------------------------------------------|
-| Cloud & Infra      | AWS (EC2, VPC, S3, RDS, EKS, Elastic Beanstalk)     |
-| Containerization   | Docker, Kubernetes, Helm, Terraform                |
-| CI/CD              | Jenkins, GitLab CI, GitHub Actions, Bitbucket      |
-| Monitoring         | Grafana, Kibana, Zabbix, Nagios, Prometheus        |
-| Scripting          | Bash, Python                                       |
-| OS & Virtualization| RHEL, Ubuntu, CentOS; VMware ESXi, KVM, VirtualBox |
-| Networking         | Cisco Routers/Switches, Firewalls, DNS, NOC tools  |
-| Databases          | MySQL, PostgreSQL, SQL Server, Oracle              |
-| Tools & Panels     | WHM, cPanel, Plesk; Slack, Bitbucket, Git, GitHub  |
+### DevOps Lead | KDS Services Pvt Ltd
 
----
-
-## 🚀 Major Projects
-
-### doctoranywhere.com  
-- Built Linux jump hosts & multi-environment deployments (Prod, Staging, UAT)  
-- Architected Route 53 DNS records and managed MySQL master-slave replication  
-
-### Secure VPC Setup  
-- Designed a best-practice AWS VPC with IGW, NAT, route tables & ACLs  
-- Fully automated via Python scripts leveraging Boto3 for repeatable deployments  
-
-### Automated Cloud Backups  
-- Developed daily backup scripts for AWS volumes with retention policy management  
-- Implemented notification emails to stakeholders for backup status  
-
-### Cloud Resource Inventory  
-- Created Shell scripts to list and categorize all AWS resources for audit purposes  
+- Kubernetes administration (On-Prem & AWS)
+- GitOps deployments using ArgoCD
+- CI/CD automation
+- Hybrid Cloud Infrastructure
+- Monitoring, Logging & Alerting
+- Production Support
+- Cloud Architecture
+- Team Leadership
 
 ---
 
-## 🎓 Education & Certifications
+# 🛠 Tech Stack
 
-- MCA, IGNOU Lucknow (2011)  
-- BCA, IGNOU Lucknow (2010)  
+## ☁️ Cloud
 
-**Certifications**  
-- AWS Certified Solutions Architect – Aug 2024  
-- AWS Certified SysOps Administrator – Aug 2024  
-- AWS Cloud Practitioner Essentials – Aug 2024  
-- RHCE / RHCSA (Red Hat Linux)  
-- CCNP Switching (Cisco)  
-- CCNA (Cisco)  
+- AWS
+- EC2
+- VPC
+- S3
+- IAM
+- RDS
+- EKS
+- ECS Fargate
+- Elastic Beanstalk
+- Systems Manager
+- Route53
+
+## 🚀 DevOps
+
+- Docker
+- Kubernetes
+- Helm
+- Terraform
+- Ansible
+- Jenkins
+- GitLab CI
+- GitHub Actions
+- ArgoCD
+
+## 📈 Monitoring
+
+- Grafana
+- DataDog
+- Zabbix
+- Kibana
+- OpenSearch
+- Nagios
+- Prometheus
+
+## 💻 Programming & Scripting
+
+- Python
+- Bash
+- Shell
+- Boto3
+- C#
+- ASP.NET
+
+## 💾 Databases
+
+- MySQL
+- PostgreSQL
+- SQL Server
+- Oracle
+
+## 💻 Operating Systems
+
+- Red Hat Enterprise Linux
+- Ubuntu
+- CentOS
+- Windows Server
+
+## 🌐 Networking
+
+- Cisco
+- Firewalls
+- DNS
+- VPN
+- Routing
+- Switching
+- Network ACL
+- Load Balancing
 
 ---
 
-## 🤝 Let’s Collaborate
+# 🏆 Professional Highlights
 
-I’m always excited to tackle new challenges in cloud architecture, automation, and reliability engineering. Let’s connect on LinkedIn or drop me an email — I’d love to hear about your next big project!  
+✅ 12+ Years in Infrastructure & DevOps
 
-<!--
-**ashish0404/ashish0404** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
--->
+✅ Led 24×7 Enterprise NOC Operations
+
+✅ AWS Infrastructure Cost Optimization
+
+✅ Kubernetes Platform Administration
+
+✅ Production Incident Management
+
+✅ CI/CD Automation
+
+✅ Infrastructure as Code
+
+✅ Cloud Migration Projects
+
+✅ High Availability Architecture
+
+✅ Monitoring & Observability
+
+---
+
+# 🚀 Featured Projects
+
+## 🏥 doctoranywhere.com
+
+- Linux Infrastructure
+- AWS VPC
+- Route53
+- MySQL Replication
+- Production, Staging & UAT environments
+
+---
+
+## 🔐 Secure AWS VPC
+
+- Internet Gateway
+- NAT Gateway
+- Route Tables
+- Network ACL
+- Python (Boto3) Automation
+
+---
+
+## ☁️ Cloud Backup Automation
+
+- Automated EBS backups
+- Retention policy
+- Email notifications
+- Python & Shell scripting
+
+---
+
+## 📊 AWS Resource Inventory
+
+- Automated AWS asset discovery
+- Cloud governance
+- Cost visibility
+- Shell scripting
+
+---
+
+# 🎓 Certifications
+
+- 🟥 Red Hat Certified Engineer (RHCE)
+- 🟥 Red Hat Certified System Administrator (RHCSA)
+- 🌐 Cisco Certified Network Associate (CCNA)
+- ☁️ AWS Solutions Architect (Training Completed)
+- ☁️ AWS SysOps Administrator (Training Completed)
+- ☁️ AWS Cloud Practitioner (Training Completed)
+
+---
+
+# 🏅 Awards
+
+🏆 Exceeded Expectations – Performance Review (2025)
+
+🏆 Shining Stars Award (3+ Times)
+
+🏆 Best Engineer Award – GAIL India
+
+🏆 Best Engineer Award – Serco Global Services
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ashish0404&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ashish0404&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish0404&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
+
+- Platform Engineering
+- GitOps Best Practices
+- Kubernetes Security
+- AWS Well-Architected Framework
+- FinOps
+- AI-powered DevOps Automation
+
+---
+
+# 🤝 Let's Connect
+
+📧 **Email:** ashish.srivastava0404@gmail.com
+
+💼 **LinkedIn:** https://linkedin.com/in/ashishsrivastava0404
+
+📍 Lucknow, Uttar Pradesh, India
+
+---
+
+> *"Automate everything. Monitor everything. Improve continuously."* 🚀
